@@ -49,6 +49,15 @@
     margin: 0 auto;
   }
 
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .amount {
+    width: 70px;
+  }
+
   .logo {
     width: 50%;
     margin: 0 1em 0 auto;
