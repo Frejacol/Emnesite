@@ -1,0 +1,56 @@
+.grid_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.grid_2-2 {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  align-items: center;
+}
+
+.logo {
+  grid-column: 2/2;
+  grid-row: 1;
+}
+
+@media (width >= 800px) {
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  main {
+    margin: 0 3em 1em 3em;
+  }
+
+  footer {
+    margin: 0 3em 1em 3em;
+  }
+
+  header {
+    margin: 1em 3em 1em 3em;
+  }
+
+  .characterCardsimg {
+    width: 310px;
+    height: 350px;
+  }
+
+  .characterCards {
+    font-size: 1.5em;
+  }
+
+  .logo {
+    width: 50%;
+    margin: 0 1em 0 auto;
+  }
+
+  footer h3 {
+    font-size: 1.6em;
+  }
+
+  p {
+    font-size: 1.3em;
+  }
+}
