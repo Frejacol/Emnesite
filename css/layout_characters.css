@@ -14,6 +14,92 @@
   grid-row: 1;
 }
 
+.characterCardsimg {
+  width: 150px;
+  height: 175px;
+  object-fit: cover;
+  object-position: top;
+  margin-top: 1em;
+}
+
+.characterCards {
+  background-color: #b38a79;
+  margin: 1em;
+  padding: 1em;
+  text-align: center;
+  border-radius: 20px;
+  font-size: 0.7em;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.characterCards:hover {
+  transform: translateY(-5px);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+  background-color: #bf988a;
+  margin: 5% auto;
+  padding: 2em;
+  border-radius: 30px;
+  width: 80%;
+  max-width: 600px;
+  position: relative;
+}
+
+.modal-image {
+  width: 200px;
+  height: 230px;
+  object-fit: cover;
+  object-position: top;
+  margin: 0 auto 1em auto;
+  display: block;
+}
+
+.close {
+  position: absolute;
+  right: 25px;
+  top: 15px;
+  font-size: 35px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #66402f;
+}
+
+.close:hover {
+  color: #000;
+}
+
+#modalName {
+  font-size: 2em;
+  font-weight: bold;
+  color: #4a3128;
+  margin: 0.5em 0 0 0.8em;
+}
+
+#modalDescription {
+  background-color: white;
+  padding: 1.5em;
+  border-radius: 20px;
+  color: #333;
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
 @media (width >= 800px) {
   .grid_1-1-1 {
     display: grid;

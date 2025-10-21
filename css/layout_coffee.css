@@ -15,10 +15,68 @@
 
 .primary {
   width: 30%;
+  margin: 0 auto;
 }
 
-.grid_1-1-1 {
+.grid_1-1-1-1-1 {
   text-align: center;
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+}
+
+.aboutcoffee {
+  background-color: #66402f;
+  border-radius: 30px;
+  margin: 1.5em;
+  padding: 0.7em 1.5em 0.7em 1.5em;
+  color: #fff;
+}
+
+.coffeetext {
+  color: #fff;
+  text-align: center;
+}
+
+.ingredients {
+  background-color: #8c5e46;
+  border-radius: 30px;
+  padding: 0.5em 0.5em 0.5em 1.5em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.amount {
+  background-color: #a67b68;
+  border-radius: 30px;
+  padding: 0.2em 1em 0.2em 1em;
+  width: 60px;
+  text-align: center;
+}
+
+.coffeeheader {
+  margin: 1em;
+}
+
+.coffee {
+  padding-top: 0.7em;
+}
+
+#prevKnap {
+  font-size: 4em;
+  align-content: center;
+  margin-left: 0.5em;
+  cursor: pointer;
+  color: #66402f;
+}
+
+#nextKnap {
+  font-size: 4em;
+  align-content: center;
+  margin-right: 0.5em;
+  cursor: pointer;
+  text-align: right;
+  color: #66402f;
 }
 
 @media (width >= 800px) {
@@ -34,20 +92,23 @@
     margin: 1em 3em 1em 3em;
   }
 
-  .grid_1-1-1 {
+  .grid_1-1-1-1-1 {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 2fr 4fr 2fr 1fr;
+    height: 200px;
   }
 
   .secondary {
     display: block;
-    width: 25%;
-    margin: 100px auto 0 auto;
+    height: 150px;
+    margin: 60px auto 0 auto;
+    width: auto;
   }
 
   .primary {
     margin: 0 auto;
-    width: 40%;
+    height: 220px;
+    width: auto;
   }
 
   .grid_1-1 {

@@ -1,25 +1,24 @@
 const coffeeData = {
-  vanillaAffogato: {
-    title: "Vanilla Affogato",
-    image: "images/VAimage_result.webp",
-    imageAlt: "A picture of a drink from the game called Vanilla Affogato",
+  prettyInPink: {
+    title: "Pretty In Pink",
+    image: "images/Pretty_in_Pink.webp",
+    imageAlt: "A picture of a drink from the game called Pretty In Pink",
     secondaryImage1: "images/NPimage_result.webp",
     secondaryImage1Alt: "Neapolitan",
     secondaryImage2: "images/CDimage_result.webp",
     secondaryImage2Alt: "Chocolate Delight",
-    howTo:
-      "Brew an espresso in a large cup. Place it on the counter and add 4 pumps of vanilla syrup. Then add 6 parts milk into the pitcher and bring it to the steam wand. Once the milk is steamed, pour it into the cup with the espresso. Decorate it with 1 scoop of vanilla ice cream, a vanilla flower, and a vanilla bean.",
+    howTo: "Brew an espresso in a small glass. Then pour the espresso into a large glass. Add 4 pumps of strawberry syrup and 6 parts cold milk. Decorate it with whipped cream and strawberry slices.",
     ingerdient1: "Espresso",
     ingredientAmount1: "1 Cup",
-    ingerdient2: "Vanilla Syrup",
+    ingerdient2: "Strawberry Syrup",
     ingredientAmount2: "4 Pumps",
-    ingerdient3: "Steamed Whole Milk",
+    ingerdient3: "Whole Milk",
     ingredientAmount3: "6 Parts",
-    ingerdient4: "Vanilla Ice Cream",
+    ingerdient4: "Whipped Creme",
     ingredientAmount4: "",
-    ingerdient5: "Vanilla Flower",
+    ingerdient5: "Strawberry Slices",
     ingredientAmount5: "",
-    ingerdient6: "Vanilla Bean",
+    ingerdient6: "",
     ingredientAmount6: "",
     ingerdient7: "",
     ingredientAmount7: "",
@@ -33,8 +32,8 @@ const coffeeData = {
     imageAlt: "A picture of a drink from the game called Neapolitan",
     secondaryImage1: "images/CDimage_result.webp",
     secondaryImage1Alt: "Chocolate Delight",
-    secondaryImage2: "images/VAimage_result.webp",
-    secondaryImage2Alt: "Vanilla Affogato",
+    secondaryImage2: "images/Pretty_in_Pink.webp",
+    secondaryImage2Alt: "Pretty In Pink",
     howTo:
       "Brew an espresso in a small glass. Then, add 2 scoops of strawberry puree into a large glass. After, add espresso, 4 pumps of chocolate syrup. and 4 parts cold milk. Decorate it with whipped cream, strawberry slices. chocolate chips, and a vanilla bean.",
     ingerdient1: "Strawberry Puree",
@@ -59,8 +58,8 @@ const coffeeData = {
     title: "Chocolate Delight",
     image: "images/CDimage_result.webp",
     imageAlt: "A picture of a drink from the game called Chocolate Delight",
-    secondaryImage1: "images/VAimage_result.webp",
-    secondaryImage1Alt: "Vanilla Affogato",
+    secondaryImage1: "images/Pretty_in_Pink.webp",
+    secondaryImage1Alt: "Pretty In Pink",
     secondaryImage2: "images/NPimage_result.webp",
     secondaryImage2Alt: "Neapolitan",
     howTo: "Brew an espresso in a small glass. Then, pour the espresso into a large glass. Add 4 pumps of chocolate syrup and 6 parts cold milk. Decorate it with whipped cream, chocolate chips, and cocoa powder.",
@@ -83,7 +82,7 @@ const coffeeData = {
   },
 };
 
-const coffeeKeys = ["vanillaAffogato", "chocolateDelight", "neapolitan"];
+const coffeeKeys = ["prettyInPink", "chocolateDelight", "neapolitan"];
 let currentIndex = 0;
 
 const primaryImage = document.getElementById("coffee_img1");

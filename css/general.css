@@ -1,8 +1,3 @@
-/* * {
-  margin: 0;
-  padding: 0;
-} */
-
 body {
   background-color: #bf988a;
   font-family: "Zain Regular";
@@ -128,17 +123,17 @@ a.button:hover {
 
 @font-face {
   font-family: "Titan One";
-  src: url(../fonts/TitanOne-Regular.ttf);
+  src: url(../fonts/TitanOne-Regular.woff2);
 }
 
 @font-face {
   font-family: "M Plus 2 Black";
-  src: url(../fonts/MPLUS2-Black.ttf);
+  src: url(../fonts/MPLUS2-Black.woff2);
 }
 
 @font-face {
   font-family: "Zain Regular";
-  src: url(../fonts/Zain-Regular.ttf);
+  src: url(../fonts/Zain-Regular.woff2);
 }
 
 .smallerImage {
@@ -153,145 +148,7 @@ footer h3 {
   color: #000;
 }
 
-.characterCardsimg {
-  width: 150px;
-  height: 175px;
-  object-fit: cover;
-  object-position: top;
-  margin-top: 1em;
-}
-
-.characterCards {
-  background-color: #b38a79;
-  margin: 1em;
-  padding: 1em;
-  text-align: center;
-  border-radius: 20px;
-  font-size: 0.7em;
-  cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
-  text-decoration: none;
-  color: inherit;
-  display: block;
-}
-
-.characterCards:hover {
-  transform: translateY(-5px); /* Løfter kortet ved hover */
-}
-
-.modal {
-  display: none;
-  position: fixed;
-  z-index: 2000;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.7);
-}
-
-/* Modal indhold */
-.modal-content {
-  background-color: #bf988a;
-  margin: 5% auto;
-  padding: 2em;
-  border-radius: 30px;
-  width: 80%;
-  max-width: 600px;
-  position: relative;
-  animation: slideIn 0.3s ease;
-}
-
-/* Animation */
-@keyframes slideIn {
-  from {
-    transform: translateY(-50px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-.modal-image {
-  width: 200px;
-  height: 230px;
-  object-fit: cover;
-  object-position: top;
-  margin: 0 auto 1em auto;
-  display: block;
-}
-
-.close {
-  position: absolute;
-  right: 25px;
-  top: 15px;
-  font-size: 35px;
-  font-weight: bold;
-  cursor: pointer;
-  color: #66402f;
-}
-
-.close:hover {
-  color: #000;
-}
-
-#modalName {
-  font-size: 2em;
-  font-weight: bold;
-  color: #4a3128;
-  margin: 0.5em 0 0 0.8em;
-}
-
-#modalDescription {
-  background-color: white;
-  padding: 1.5em;
-  border-radius: 20px;
-  color: #333;
-  font-size: 1.2em;
-  line-height: 1.6;
-}
-
 h1 {
   text-align: center;
   color: #402218;
-}
-
-.aboutcoffee {
-  background-color: #66402f;
-  border-radius: 30px;
-  margin: 1.5em;
-  padding: 0.7em 1.5em 0.7em 1.5em;
-  color: #fff;
-}
-
-.coffeetext {
-  color: #fff;
-  text-align: center;
-}
-
-.ingredients {
-  background-color: #8c5e46;
-  border-radius: 30px;
-  padding: 0.5em 0.5em 0.5em 1.5em;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.amount {
-  background-color: #a67b68;
-  border-radius: 30px;
-  padding: 0.2em 1em 0.2em 1em;
-  width: 60px;
-  text-align: center;
-}
-
-.coffeeheader {
-  margin: 1em;
-}
-
-.coffee {
-  padding-top: 0.7em;
 }
