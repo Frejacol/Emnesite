@@ -103,6 +103,18 @@ const coffeeAmount1 = document.getElementById("amount1");
 const coffeeAmount2 = document.getElementById("amount2");
 const coffeeAmount3 = document.getElementById("amount3");
 const coffeeAmount4 = document.getElementById("amount4");
+const coffeeAmount5 = document.getElementById("amount5");
+const coffeeAmount6 = document.getElementById("amount6");
+const coffeeAmount7 = document.getElementById("amount7");
+const coffeeAmount8 = document.getElementById("amount8");
+const wrapper1 = document.getElementById("ingredient1_wrapper");
+const wrapper2 = document.getElementById("ingredient2_wrapper");
+const wrapper3 = document.getElementById("ingredient3_wrapper");
+const wrapper4 = document.getElementById("ingredient4_wrapper");
+const wrapper5 = document.getElementById("ingredient5_wrapper");
+const wrapper6 = document.getElementById("ingredient6_wrapper");
+const wrapper7 = document.getElementById("ingredient7_wrapper");
+const wrapper8 = document.getElementById("ingredient8_wrapper");
 
 function updateCoffee(coffeeKey) {
   const data = coffeeData[coffeeKey];
@@ -118,18 +130,30 @@ function updateCoffee(coffeeKey) {
     primaryImage.alt = data.imageAlt;
     coffeeName.textContent = data.title;
     coffeeHowTo.textContent = data.howTo;
-    coffeeIngerdient1.textContent = data.ingerdient1;
-    coffeeIngerdient2.textContent = data.ingerdient2;
-    coffeeIngerdient3.textContent = data.ingerdient3;
-    coffeeIngerdient4.textContent = data.ingerdient4;
-    coffeeIngerdient5.textContent = data.ingerdient5;
-    coffeeIngerdient6.textContent = data.ingerdient6;
-    coffeeIngerdient7.textContent = data.ingerdient7;
-    coffeeIngerdient8.textContent = data.ingerdient8;
-    coffeeAmount1.textContent = data.ingredientAmount1;
-    coffeeAmount2.textContent = data.ingredientAmount2;
-    coffeeAmount3.textContent = data.ingredientAmount3;
-    coffeeAmount4.textContent = data.ingredientAmount4;
+    setIngredient(wrapper1, coffeeIngerdient1, coffeeAmount1, data.ingerdient1, data.ingredientAmount1);
+    setIngredient(wrapper2, coffeeIngerdient2, coffeeAmount2, data.ingerdient2, data.ingredientAmount2);
+    setIngredient(wrapper3, coffeeIngerdient3, coffeeAmount3, data.ingerdient3, data.ingredientAmount3);
+    setIngredient(wrapper4, coffeeIngerdient4, coffeeAmount4, data.ingerdient4, data.ingredientAmount4);
+    setIngredient(wrapper5, coffeeIngerdient5, coffeeAmount5, data.ingerdient5, data.ingerdientAmount5);
+    setIngredient(wrapper6, coffeeIngerdient6, coffeeAmount6, data.ingerdient6, data.ingredientAmount6);
+    setIngredient(wrapper7, coffeeIngerdient7, coffeeAmount7, data.ingerdient7, data.ingredientAmount7);
+    setIngredient(wrapper8, coffeeIngerdient8, coffeeAmount8, data.ingerdient8, data.ingredientAmount8);
+  }
+}
+
+function setIngredient(wrapper, element, amountElement, text, amount) {
+  if (text) {
+    element.textContent = text;
+    if (amountElement && amount) {
+      amountElement.textContent = amount;
+      amountElement.style = "display:flex; justify-content:center;";
+    } else {
+      amountElement.style.display = "none";
+    }
+    wrapper.style.display = "flex";
+  } else {
+    wrapper.style.display = "none";
+    amountElement.style.display = "none";
   }
 }
 

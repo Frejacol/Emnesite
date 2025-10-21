@@ -14,7 +14,7 @@
 }
 
 .primary {
-  width: 60%;
+  width: 30%;
 }
 
 .grid_1-1-1 {
@@ -41,12 +41,13 @@
 
   .secondary {
     display: block;
-    width: 40%;
-    margin: 0 auto;
+    width: 25%;
+    margin: 100px auto 0 auto;
   }
 
   .primary {
     margin: 0 auto;
+    width: 40%;
   }
 
   .grid_1-1 {
